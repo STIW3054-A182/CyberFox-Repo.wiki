@@ -13,3 +13,19 @@
 ## logging-logger :
 
 * https://dzone.com/articles/logging-with-log4j-in-java
+
+## Count the number of players :
+
+* https://airbrake.io/blog/java-exception-handling/malformedurlexception
+* https://www.geeksforgeeks.org/moving-file-one-directory-another-using-java/
+
+## Display all players from KEDAH :
+
+* https://javavids.com/video/how-to-easily-read-data-from-properties-file-in-java
+* https://www.roseindia.net/java/example/java/core/how-to-read-properties-file-in-java.shtml
+* http://www.instanceofjava.com/2018/01/how-to-read-values-from-properties-file.html
+* https://www.javatpoint.com/linear-search-in-java
+* https://stackoverflow.com/questions/26345075/how-to-search-for-keywords-in-strings
+
+## Properties file :
+* https://www.mkyong.com/java/java-properties-file-examples/
