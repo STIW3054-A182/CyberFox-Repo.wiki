@@ -1,3 +1,2 @@
 * [REFERENCES](https://github.com/STIW3054-A182/CyberFox-Repo/wiki/REFERENCES)
-* [COUNT THE NUMBER OF PLAYERS](https://github.com/STIW3054-A182/CyberFox-Repo/wiki/COUNT-THE-NUMBER-OF-PLAYERS)
-* [DISPLAY ALL PLAYER FROM KEDAH](https://github.com/STIW3054-A182/CyberFox-Repo/wiki/DISPLAY-ALL-PLAYER-FROM-KEDAH)
+
