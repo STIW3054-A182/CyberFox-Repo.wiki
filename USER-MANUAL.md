@@ -14,4 +14,4 @@
 * After that, click Select All file to import that project -> click OK
 
 * Click on check.java class (main class pf the project), run it.
-![image](https://user-images.githubusercontent.com/37438543/58065729-40552980-7bb9-11e9-89bd-47e6dd8ac462.png)
+![image](https://user-images.githubusercontent.com/37438543/58066004-37188c80-7bba-11e9-9d86-ad62da74f378.png)
