@@ -1,3 +1,3 @@
 JAVADOC link
 
-https://github.com/STIW3054-A182/CyberFox-Repo/blob/master/doc/index.html
+https://stiw3054-a182.github.io/CyberFox-Repo/doc/
