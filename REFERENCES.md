@@ -19,7 +19,7 @@
 * https://airbrake.io/blog/java-exception-handling/malformedurlexception
 * https://www.geeksforgeeks.org/moving-file-one-directory-another-using-java/
 
-## Display all players from KEDAH :
+## Display :
 
 * https://javavids.com/video/how-to-easily-read-data-from-properties-file-in-java
 * https://www.roseindia.net/java/example/java/core/how-to-read-properties-file-in-java.shtml
