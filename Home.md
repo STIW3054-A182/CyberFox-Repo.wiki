@@ -1,6 +1,6 @@
 # Welcome to the CyberFox-Repo wiki!
 
-## 1. USER MANUAL
+## 1. [USER MANUAL](https://github.com/STIW3054-A182/CyberFox-Repo/wiki/USER-MANUAL)
 
 ## 2. SAMPLE OUTPUT
 
