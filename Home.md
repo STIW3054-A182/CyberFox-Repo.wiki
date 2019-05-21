@@ -23,15 +23,13 @@
 - https://www.geeksforgeeks.org/url-class-java-examples/
 - https://www.geeksforgeeks.org/check-if-url-is-valid-or-not-in-java/
 - https://stackoverflow.com/questions/15758685/how-to-write-logs-in-text-file-when-using-java-util-
-
-**logging-logger :**
 - https://dzone.com/articles/logging-with-log4j-in-java
 
 **Count the number of players :**
 - https://airbrake.io/blog/java-exception-handling/malformedurlexception
 - https://www.geeksforgeeks.org/moving-file-one-directory-another-using-java/ 
 			   
-**Display all players from KEDAH :**
+**Display Data :**
 - https://javavids.com/video/how-to-easily-read-data-from-properties-file-in-java
 - https://www.roseindia.net/java/example/java/core/how-to-read-properties-file-in-java.shtml
 - http://www.instanceofjava.com/2018/01/how-to-read-values-from-properties-file.html
