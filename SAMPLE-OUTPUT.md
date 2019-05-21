@@ -1,5 +1,7 @@
 ## OUTPUT
-https://github.com/STIW3054-A182/CyberFox-Repo/blob/master/resources/output/1.PNG
+
+![alt text](https://github.com/STIW3054-A182/CyberFox-Repo/blob/master/resources/output/1.PNG)
+
 
 https://github.com/STIW3054-A182/CyberFox-Repo/blob/master/resources/output/2.PNG
 
